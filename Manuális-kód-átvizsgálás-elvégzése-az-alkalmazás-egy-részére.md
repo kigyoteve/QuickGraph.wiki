@@ -1,1 +1,1 @@
-Dokumentáció majd ide
+Kiszedtünk egy lambdát ami csak visszaadja a paramétert. 
