@@ -1,1 +1,1 @@
-BreadthFirstSearchAlgorithm outEdgeEnumerator tagváltozója értelmetlen. Annyit csinál, hogy visszaadja a paramétert minden módosítás nélkül, így elhagyható. 
+* BreadthFirstSearchAlgorithm outEdgeEnumerator tagváltozója értelmetlen. Annyit csinál, hogy visszaadja a paramétert minden módosítás nélkül, így elhagyható. 
