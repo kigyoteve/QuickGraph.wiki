@@ -4,3 +4,4 @@
 
 # Második rész
 - [Egységtesztek készítése](https://github.com/kigyoteve/QuickGraph/wiki/Egys%C3%A9gtesztek-k%C3%A9sz%C3%ADt%C3%A9se)
+- [](https://github.com/kigyoteve/QuickGraph/wiki/Tesztek-k%C3%B3dlefedetts%C3%A9g%C3%A9nek-m%C3%A9r%C3%A9se-%C3%A9s-ez-alapj%C3%A1n-tesztk%C3%A9szlet-b%C5%91v%C3%ADt%C3%A9se)
